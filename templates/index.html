@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>محمل الفيديوهات</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>محمل الفيديوهات</h1>
+        <p>الصق رابط الفيديو أدناه لبدء التحميل</p>
+
+        <form id="video-form">
+            <input type="text" id="video-url" placeholder="https://www.youtube.com/watch?v=..." required>
+            <button type="submit">جلب معلومات الفيديو</button>
+        </form>
+
+        <div id="video-info" class="hidden">
+            <h2 id="video-title"></h2>
+            <img id="video-thumbnail" src="" alt="صورة مصغرة للفيديو">
+            <div id="formats-container">
+                <!-- سيتم ملء خيارات التحميل هنا بواسطة JavaScript -->
+            </div>
+        </div>
+
+        <div id="loading" class="hidden">
+            <p>جاري جلب المعلومات، يرجى الانتظار...</p>
+        </div>
+
+        <div id="error" class="hidden">
+            <p id="error-message"></p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

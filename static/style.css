@@ -1,0 +1,152 @@
+/* General Body Styles */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f0f2f5;
+    color: #1c1e21;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    direction: rtl;
+}
+
+/* Main Container */
+.container {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: #1877f2;
+    margin-bottom: 1rem;
+}
+
+p {
+    color: #606770;
+    margin-bottom: 1.5rem;
+}
+
+/* Form Styles */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+input[type="text"] {
+    padding: 12px;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+    font-size: 1rem;
+    text-align: left; /* Keep LTR for URLs */
+    direction: ltr;
+}
+
+input[type="text"]:focus {
+    border-color: #1877f2;
+    outline: none;
+    box-shadow: 0 0 0 2px #e7f3ff;
+}
+
+button {
+    background-color: #1877f2;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #166fe5;
+}
+
+/* Video Info Section */
+#video-info {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid #dddfe2;
+}
+
+#video-title {
+    font-size: 1.2rem;
+    color: #1c1e21;
+}
+
+#video-thumbnail {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Formats Container */
+#formats-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1rem;
+}
+
+.format-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #f7f8fa;
+    border: 1px solid #dddfe2;
+    border-radius: 6px;
+}
+
+.format-label {
+    font-weight: 500;
+}
+
+.download-btn {
+    background-color: #42b72a;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.download-btn:hover {
+    background-color: #36a420;
+}
+
+/* Utility Classes */
+.hidden {
+    display: none;
+}
+
+/* Loading and Error Messages */
+#loading, #error {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border-radius: 6px;
+}
+
+#loading {
+    background-color: #e7f3ff;
+    color: #1877f2;
+}
+
+#error {
+    background-color: #fbebeb;
+    color: #c91c1c;
+}
